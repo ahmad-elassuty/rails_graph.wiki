@@ -15,10 +15,10 @@ RailsGraph.configure do |config|
   # Configure Class Hierarchy parsing, default: true
   config.inheritance = false
 
-  # Create Database and Tables entities, default true
+  # Create Database and Tables entities, default: true
   config.database = false
 
-  # Create Packwerk packages, default false
+  # Create Packwerk packages, default: false
   config.include_packwerk = true
 end
 ```
