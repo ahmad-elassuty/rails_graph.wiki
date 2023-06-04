@@ -16,7 +16,7 @@ RailsGraph.configure do |config|
   config.inheritance = false
 
   # Create Database and Tables entities, default: true
-  config.database = false
+  config.databases = false
 
   # Create Packwerk packages, default: false
   config.include_packwerk = true
