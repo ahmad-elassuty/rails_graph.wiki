@@ -20,5 +20,8 @@ RailsGraph.configure do |config|
 
   # Create Packwerk packages, default: false
   config.include_packwerk = true
+
+  # Create Gems, default: false
+  config.gems = true
 end
 ```
